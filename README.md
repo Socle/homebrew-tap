@@ -1,5 +1,5 @@
-# Triskel Homebrew tap
+# SGKterm Homebrew tap
 
-Homebrew tap for Triskel, a desktop SSH client.
+Homebrew tap for [SGKterm](https://github.com/Socle/sgkterm), an SSH client.
 
 No cask is available yet.
