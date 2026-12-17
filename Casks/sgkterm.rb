@@ -1,6 +1,6 @@
 cask "sgkterm" do
-  version "0.8.2"
-  sha256 "b1a95b8b214f731e9be42fc8a2413eb1fce3c0abf95556c0005d77262f97298f"
+  version "0.9.0"
+  sha256 "1237226965e25ced31a9380e37a0b1aec50636f9b3760f938435439dec858c9c"
 
   url "https://github.com/Socle/sgkterm/releases/download/v#{version}/SGKterm-#{version}.dmg",
       verified: "github.com/Socle/sgkterm/"
